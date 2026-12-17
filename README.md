@@ -96,7 +96,7 @@ deepseek-games-skill/
 Node.js 22 ou plus récent suffit (aucune installation de dépendances) :
 
 ```bash
-npm test                    # lance les 3 suites, 20 tests au total
+npm test                    # lance les 3 suites, 21 tests au total
 npm run build:manifests     # régénère les manifestes depuis upstream/
 ```
 
@@ -121,7 +121,7 @@ reviewed upstream commits: `awesome-gamedev-skills` (83 skills, Apache-2.0),
 `three-agent-skills` (2 skills, MIT) and `unity-skills` (37 skills, Unity Companion License for
 Unity-dependent projects). Install each directory under `plugins/` with **Plugins > Add plugin**
 or `plugin_manager install_bundle`. Node 22+ runs the dependency-free test scripts
-(`npm test`, 20 tests). Each plugin registers a per-agent skill provider, updates the live
+(`npm test`, 21 tests). Each plugin registers a per-agent skill provider, updates the live
 catalog immediately, takes precedence over same-name skills from the preset or user roots, and
 makes no network calls at runtime. The Unity skills instruct the agent to use the Unity CLI,
 Unity docs or packages where relevant; those tools are not bundled. See each plugin's README

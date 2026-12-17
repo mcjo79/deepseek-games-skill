@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Compétences awesome gamedev",
-    "description": "Ajoute 83 compétences de développement de jeux issues d'awesome-gamedev-agent-skills à chaque agent DSH : le routeur et 82 guides moteurs, disciplines, genres et flux de travail. Demandez un jeu ou nommez explicitement le routeur ; les compétences correspondantes sont ensuite chargées à la demande. Le catalogue est un instantané épinglé sous Apache-2.0, sans accès réseau à l'exécution ni mise à jour automatique. Tant que le plugin est actif, ses copies priment sur les compétences de même nom du preset ou de ~/.agents/skills ; le désactiver retire ses copies et rend ces compétences à nouveau visibles. Les fichiers embarqués restent dans le paquet."
+    "description": "Ajoute 83 compétences de développement de jeux issues d'awesome-gamedev-agent-skills à chaque agent DSH : le routeur et 82 guides moteurs, disciplines, genres et flux de travail. Demandez un jeu ou nommez explicitement le routeur ; les compétences correspondantes sont ensuite chargées à la demande. Le catalogue est un instantané épinglé sous Apache-2.0, sans accès réseau à l'exécution ni mise à jour automatique. Tant que le plugin est actif, ses copies priment sur les compétences de même nom du preset ou de ~/.agents/skills ; le désactiver retire ses copies et rend ces compétences à nouveau visibles. Les fichiers embarqués restent dans le paquet.",
+    "detail": "docs/DETAIL.fr.md"
   }
 }

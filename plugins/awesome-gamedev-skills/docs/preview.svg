@@ -1,0 +1,44 @@
+<svg width="640" height="300" viewBox="0 0 640 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gamedev-preview-bg" x1="40" y1="0" x2="600" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101022" />
+      <stop offset="1" stop-color="#1D2A58" />
+    </linearGradient>
+    <radialGradient id="gamedev-preview-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 150) rotate(90) scale(142 235)">
+      <stop stop-color="#637CFF" stop-opacity=".36" />
+      <stop offset="1" stop-color="#637CFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gamedev-preview-pad" x1="5" y1="10" x2="30" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6ADCF6" />
+      <stop offset="1" stop-color="#5C6CF0" />
+    </linearGradient>
+    <mask id="gamedev-preview-cutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+      <path d="M10.5 10.5H25.5C27.8 10.5 29.2 11.7 30.1 13.7L32.7 20.3C33.9 23.1 31.8 26.2 28.8 26C27.5 25.9 26.5 25.4 25.8 24.4L24.2 22.3H11.8L10.2 24.4C9.5 25.4 8.5 25.9 7.2 26C4.2 26.2 2.1 23.1 3.3 20.3L5.9 13.7C6.8 11.7 8.2 10.5 10.5 10.5Z" fill="#fff" />
+      <rect x="11.2" y="14.7" width="2.1" height="6.4" rx="0.65" fill="#000" />
+      <rect x="9.05" y="16.85" width="6.4" height="2.1" rx="0.65" fill="#000" />
+      <circle cx="23.9" cy="17" r="1.45" fill="#000" />
+      <circle cx="26.35" cy="19.65" r="1.45" fill="#000" />
+    </mask>
+  </defs>
+
+  <rect width="640" height="300" rx="24" fill="url(#gamedev-preview-bg)" />
+  <circle cx="320" cy="150" r="142" fill="url(#gamedev-preview-glow)" />
+
+  <g stroke="#7FCBFF" fill="none">
+    <ellipse cx="320" cy="148" rx="274" ry="92" transform="rotate(-8 320 148)" stroke-width="1.4" opacity=".30" />
+    <ellipse cx="320" cy="150" rx="220" ry="118" transform="rotate(32 320 150)" stroke-width="1.4" opacity=".18" />
+  </g>
+
+  <g fill="#8BE9FF">
+    <circle cx="72" cy="128" r="5" opacity=".85" />
+    <circle cx="109" cy="223" r="3" opacity=".65" />
+    <circle cx="558" cy="91" r="4" opacity=".8" />
+    <circle cx="559" cy="196" r="6" opacity=".75" />
+    <circle cx="485" cy="47" r="2.5" opacity=".7" />
+    <circle cx="159" cy="66" r="3" opacity=".7" />
+  </g>
+
+  <svg x="100" y="25" width="440" height="250" viewBox="3.3 10.1 29.4 16" preserveAspectRatio="xMidYMid meet">
+    <rect width="36" height="36" fill="url(#gamedev-preview-pad)" mask="url(#gamedev-preview-cutouts)" />
+  </svg>
+</svg>

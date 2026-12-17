@@ -16,6 +16,7 @@
     "upstream-pin.json",
     "locale/*.json",
     "icon.svg",
+    "docs",
     "upstream",
     "scripts",
     "README.md"

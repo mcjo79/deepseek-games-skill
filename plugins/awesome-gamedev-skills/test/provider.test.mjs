@@ -40,6 +40,20 @@ test('the manifest describes the pinned, complete upstream catalog', () => {
   }
 })
 
+test('localized metadata points to valid one-image detail documents', () => {
+  for (const locale of ['en', 'fr']) {
+    const meta = JSON.parse(readFileSync(path.join(packageDir, 'locale', `${locale}.json`), 'utf8')).meta
+    assert.equal(meta.detail, locale === 'en' ? 'docs/DETAIL.md' : 'docs/DETAIL.fr.md')
+    const lines = readFileSync(path.join(packageDir, meta.detail), 'utf8').trimEnd().split(/\r?\n/)
+    assert.equal(lines.length, 1)
+    assert.match(lines[0], /^!\[[^\]]+\]\(preview\.svg\)$/)
+    assert.ok(existsSync(path.join(packageDir, 'docs', 'preview.svg')))
+  }
+  const preview = readFileSync(path.join(packageDir, 'docs', 'preview.svg'), 'utf8')
+  assert.match(preview, /width="640" height="300"/)
+  assert.doesNotMatch(preview, /<(?:text|style|script|image|foreignObject)\b/)
+})
+
 test('the provider lists every skill with packaged paths and reads each body', async () => {
   const provider = createProvider()
   assert.equal(provider.name, PROVIDER_NAME)

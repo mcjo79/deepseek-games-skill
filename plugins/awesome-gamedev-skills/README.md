@@ -66,6 +66,7 @@ rejects an invalid name, a directory/name mismatch, a duplicate or an empty desc
 | `cordis.patch.yml` | DSH bundle declaration |
 | `locale/en.json`, `locale/fr.json` | Title and description shown by Plugin Manager |
 | `icon.svg` | Original plugin icon |
+| `docs/DETAIL.md`, `docs/DETAIL.fr.md`, `docs/preview.svg` | Localized one-image detail documents and their shared feature illustration |
 | `scripts/build-manifest.mjs` | Manifest generator |
 | `test/provider.test.mjs` | Manifest, provider and per-agent attachment tests |
 
@@ -142,6 +143,7 @@ Le script refuse un nom invalide, un nom de dossier différent, un doublon ou un
 | `cordis.patch.yml` | Déclaration du bundle DSH |
 | `locale/en.json`, `locale/fr.json` | Titre et description affichés par le gestionnaire de plugins |
 | `icon.svg` | Icône originale du plugin |
+| `docs/DETAIL.md`, `docs/DETAIL.fr.md`, `docs/preview.svg` | Documents de détail localisés à une image et leur illustration commune |
 | `scripts/build-manifest.mjs` | Générateur du manifeste |
 | `test/provider.test.mjs` | Tests du manifeste, du fournisseur et du rattachement par agent |
 
