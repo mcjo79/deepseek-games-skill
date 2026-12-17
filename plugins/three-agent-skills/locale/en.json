@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Three.js agent skills",
+    "description": "Adds the 2 Three.js and React Three Fiber best-practice skills from emalorenzo/three-agent-skills to each DSH agent: three-best-practices and r3f-best-practices, with their rule files. Ask about writing, reviewing or optimizing Three.js, R3F, Drei, shader or WebXR code. The pinned MIT snapshot has no runtime network access and does not update automatically. While enabled, its copies take precedence over same-name skills from the preset or ~/.agents/skills; disabling removes them and makes those skills visible again.",
+    "detail": "docs/DETAIL.md"
+  }
+}

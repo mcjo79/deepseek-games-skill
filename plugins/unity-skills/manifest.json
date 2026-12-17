@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills",
+    "commit": "47a7723ca7f8d4e8fccd26eeb9bb98ab29716ae3",
+    "capturedAt": "2026-12-17",
+    "license": "Unity Companion License",
+    "licenseUrl": "https://unity.com/legal/licenses/unity-companion-license",
+    "licenseFile": "upstream/LICENSE.md"
+  },
+  "count": 37,
+  "skills": [
+    {
+      "name": "build-gtk",
+      "description": "Builds graph tools with Unity Graph Toolkit (GTK) on 6.6+, state machines on 6.7+, and importers for runtime assets. Use this skill for graph, node or state machine editors, or GraphView migrations. Not for Shader Graph, VFX Graph or Animator.",
+      "category": "unity",
+      "skillFile": "upstream/skills/build-gtk/SKILL.md"
+    },
+    {
+      "name": "build-live-game",
+      "description": "Builds and operates a live game backend on Unity Gaming Services. Make sure to use this skill when the user wants sign-in or sign-in checks, trusted server-side game logic, player progress, remote config, achievements, battle passes or leaderboards.",
+      "category": "unity",
+      "skillFile": "upstream/skills/build-live-game/SKILL.md"
+    },
+    {
+      "name": "build-multiplayer-game",
+      "description": "Builds Unity online multiplayer, from matchmaking to gameplay sync. Make sure to use this skill when the user asks to add online play, host or join games, or fix lag, desync or connection failures. Not for voice chat or backend features.",
+      "category": "unity",
+      "skillFile": "upstream/skills/build-multiplayer-game/SKILL.md"
+    },
+    {
+      "name": "configure-2d-pixel-perfect",
+      "description": "Sets up, diagnoses, and fixes pixel perfect 2D rendering with PixelPerfectCamera in URP or Built-in. Use when a retro-style or pixel art 2D game looks blurry, jittery, or misaligned. Not for HD 2D or high-resolution art.",
+      "category": "unity",
+      "skillFile": "upstream/skills/configure-2d-pixel-perfect/SKILL.md"
+    },
+    {
+      "name": "craft-game-floors",
+      "description": "Makes a Unity game playable and finished: core loop, art style, lighting, juice, sound, menus, saves, look scoring. Use for a first playable version, or one with no goal or win state, programmer art, a flat or silent feel, or polish needs.",
+      "category": "unity",
+      "skillFile": "upstream/skills/craft-game-floors/SKILL.md"
+    },
+    {
+      "name": "create-2d-physics",
+      "description": "Creates and fixes Unity 2D physics in both systems, 2D Physics Core and the legacy Rigidbody 2D system. Use when the user asks about any 2D physics task, even if neither system is named. Not for 3D physics.",
+      "category": "unity",
+      "skillFile": "upstream/skills/create-2d-physics/SKILL.md"
+    },
+    {
+      "name": "create-tile-palette-or-rule-tiles",
+      "description": "Creates a 2D tile palette from sprites or textures, or makes tiles change based on their neighbours. Use when the user wants a tile palette or tiles that connect to their neighbours as they paint, even when they don't name them.",
+      "category": "unity",
+      "skillFile": "upstream/skills/create-tile-palette-or-rule-tiles/SKILL.md"
+    },
+    {
+      "name": "create-ui",
+      "description": "Creates, edits, and explains Unity game and editor UI in UI Toolkit, uGUI, or IMGUI, matching the framework the project already uses. Use when the user wants a menu, HUD, or editor window built, changed, styled, or explained.",
+      "category": "unity",
+      "skillFile": "upstream/skills/create-ui/SKILL.md"
+    },
+    {
+      "name": "create-xr",
+      "description": "Sets up a Unity project for XR. Use when user asks for XR, OpenXR, Quest graphics or XR rig.",
+      "category": "unity",
+      "skillFile": "upstream/skills/create-xr/SKILL.md"
+    },
+    {
+      "name": "fix-3d-physics-collisions",
+      "description": "Diagnoses and fixes 3D PhysX collision, trigger, and raycast problems. Use when asked to fix OnCollisionEnter or OnTriggerEnter not firing, objects passing through each other, raycasts that miss, or a misbehaving MeshCollider.",
+      "category": "unity",
+      "skillFile": "upstream/skills/fix-3d-physics-collisions/SKILL.md"
+    },
+    {
+      "name": "generate-editor-search-query",
+      "description": "Generates Unity Search queries and opens the Search window to find assets or scene objects. Use when the user asks to find, filter, or list assets, GameObjects, components, or references in the Editor, not on disk.",
+      "category": "unity",
+      "skillFile": "upstream/skills/generate-editor-search-query/SKILL.md"
+    },
+    {
+      "name": "implement-in-app-purchases",
+      "description": "Implements, configures, and debugs Unity In-App Purchases, including subscriptions, receipt validation, and direct-to-customer payments via Stripe or Coda. Use when asked about real-money purchases or microtransactions, or migrating from native store billing, RevenueCat, Adapty, Essential Kit, or UniPay.",
+      "category": "unity",
+      "skillFile": "upstream/skills/implement-in-app-purchases/SKILL.md"
+    },
+    {
+      "name": "import-and-optimize-cad-models",
+      "description": "Imports and optimizes CAD models and point clouds with Asset Transformer Toolkit (Pixyz). Make sure to use this skill when the user wants to import CAD or point cloud files, or build RuleSets, Actions, or LODs for them.",
+      "category": "unity",
+      "skillFile": "upstream/skills/import-and-optimize-cad-models/SKILL.md"
+    },
+    {
+      "name": "initialize-ai-navigation",
+      "description": "Sets up and configures Unity AI Navigation, including NavMesh surfaces, agents, obstacles, and links. Use when the user asks about navigation meshes, pathfinding, patrol routes, or obstacle avoidance.",
+      "category": "unity",
+      "skillFile": "upstream/skills/initialize-ai-navigation/SKILL.md"
+    },
+    {
+      "name": "instrument-game-telemetry",
+      "description": "Adds telemetry events to a Unity game with the Insights Events package, covering retention, level difficulty and economy balance. Use to instrument, add, extend, retrofit or fix game analytics, telemetry or tracking, or to migrate from Firebase, GA4 or AppsFlyer. Not for querying or exporting data already collected.",
+      "category": "unity",
+      "skillFile": "upstream/skills/instrument-game-telemetry/SKILL.md"
+    },
+    {
+      "name": "levelplay-unity-integration",
+      "description": "Integrates LevelPlay mediation into a Unity game and proposes where ads belong. Make sure to use this skill when the user asks about adding rewarded, interstitial, or banner ads (even from one network or without naming LevelPlay), ad privacy settings, creating ad units, Android or iOS ad build failures, or migrating from Unity Ads or ironSource.",
+      "category": "unity",
+      "skillFile": "upstream/skills/levelplay-unity-integration/SKILL.md"
+    },
+    {
+      "name": "light-scene",
+      "description": "Sets up, repairs and restyles the lighting of a Unity scene, from the first lights and bake to a new mood or lighting that changes over time. Make sure to use this skill when a scene needs lighting, or its lighting looks wrong or costs too much.",
+      "category": "unity",
+      "skillFile": "upstream/skills/light-scene/SKILL.md"
+    },
+    {
+      "name": "localize-unity-project",
+      "description": "Sets up Unity Localization, including locales, String and Asset Tables, and CJK fonts. Use when the user wants to add languages or translate UI text.",
+      "category": "unity",
+      "skillFile": "upstream/skills/localize-unity-project/SKILL.md"
+    },
+    {
+      "name": "manage-cloud-build",
+      "description": "Sets up Unity Build Automation build targets and diagnoses failed cloud builds. Make sure to use this skill when the user wants to set up cloud builds for a project or asks why a cloud build failed, but not for local builds or Pipeline Automation.",
+      "category": "unity",
+      "skillFile": "upstream/skills/manage-cloud-build/SKILL.md"
+    },
+    {
+      "name": "manage-sprite-atlas",
+      "description": "Manages SpriteAtlas assets through a prebuild pipeline, covering master and variant atlases, packing settings, and platform overrides. Use when asked to create or optimize sprite atlases.",
+      "category": "unity",
+      "skillFile": "upstream/skills/manage-sprite-atlas/SKILL.md"
+    },
+    {
+      "name": "migrate-birp-to-urp",
+      "description": "Plans, executes, and troubleshoots migration from the Built-in Render Pipeline to URP. Use when asked to convert a project, scene, material, or shader to URP, or to fix visuals broken by the change.",
+      "category": "unity",
+      "skillFile": "upstream/skills/migrate-birp-to-urp/SKILL.md"
+    },
+    {
+      "name": "new-unity-project",
+      "description": "Guides creating a new Unity project, from concept, platforms, and monetization to source control and packages. Use when the user asks to start a new game or prototype. Runs an opinionated paved path by default.",
+      "category": "unity",
+      "skillFile": "upstream/skills/new-unity-project/SKILL.md"
+    },
+    {
+      "name": "optimize-audio",
+      "description": "Optimizes audio memory, CPU cost, and playback quality through import settings and mixer configuration. Use when asked to reduce audio memory or Audio Mixer CPU cost, change clip Load Types, sample rates or codecs, or force 3D audio to mono.",
+      "category": "unity",
+      "skillFile": "upstream/skills/optimize-audio/SKILL.md"
+    },
+    {
+      "name": "optimize-text-mesh-pro",
+      "description": "Optimizes TextMeshPro rendering, memory, and font setup, including font asset stacks, fallback atlases, SDF quality, and worldspace text. Use when the user asks about TextMeshPro font assets, CJK font fallbacks, or TMP memory, build size, quality or performance, not about translating text.",
+      "category": "unity",
+      "skillFile": "upstream/skills/optimize-text-mesh-pro/SKILL.md"
+    },
+    {
+      "name": "optimize-web",
+      "description": "Optimizes Unity WebGL and WebGPU builds for smaller downloads, faster loading, and smoother browser performance. Use when asked to shrink a web build, speed up its load, or fix stutter, memory or battery problems in the browser.",
+      "category": "unity",
+      "skillFile": "upstream/skills/optimize-web/SKILL.md"
+    },
+    {
+      "name": "project-auditor-fixes",
+      "description": "Runs a Project Auditor scan on a Unity project and fixes the reported issues in small, reviewable batches. Use when asked to audit a Unity project and fix the code, asset or settings issues Project Auditor finds.",
+      "category": "unity",
+      "skillFile": "upstream/skills/project-auditor-fixes/SKILL.md"
+    },
+    {
+      "name": "route-audio-to-mixer-groups",
+      "description": "Routes Audio Sources into existing Audio Mixer Groups, classifying each source by what it plays. Use when the user asks about cleaning up mixer assignments, routing audio through a mixer, or which group a sound belongs in.",
+      "category": "unity",
+      "skillFile": "upstream/skills/route-audio-to-mixer-groups/SKILL.md"
+    },
+    {
+      "name": "setup-vivox-voice-chat",
+      "description": "Adds and configures in-game voice and text chat with Unity Vivox. Use when asked to add voice or text chat to a multiplayer game, such as team channels, proximity voice, mute controls or private messages.",
+      "category": "unity",
+      "skillFile": "upstream/skills/setup-vivox-voice-chat/SKILL.md"
+    },
+    {
+      "name": "shader-graph-create-custom-node",
+      "description": "Generates custom Shader Graph nodes from HLSL code by reflection. Use when asked for a new Shader Graph node, or to make existing HLSL work as a reflected function node.",
+      "category": "unity",
+      "skillFile": "upstream/skills/shader-graph-create-custom-node/SKILL.md"
+    },
+    {
+      "name": "sprite-editor",
+      "description": "Edits sprite rectangles, names, borders, pivots, outlines, and slicing in a texture's import data by generating C# Editor scripts. Use when asked to slice a sprite sheet or change sprite pivots, borders, or outlines by script.",
+      "category": "unity",
+      "skillFile": "upstream/skills/sprite-editor/SKILL.md"
+    },
+    {
+      "name": "sprite-segment-3x3grid",
+      "description": "Segments a Sprite texture into a 3x3 grid and outputs a pattern of cells matching the center cell's color. Use when asked to analyze, compare, or document a sprite's structure or color distribution.",
+      "category": "unity",
+      "skillFile": "upstream/skills/sprite-segment-3x3grid/SKILL.md"
+    },
+    {
+      "name": "transform-cli",
+      "description": "Drives the Asset Transformer SDK (Pixyz) with Transform CLI, outside the Unity Editor. Make sure to use this skill when the user asks to convert (e.g. STEP to GLB), optimize, render or export CAD or 3D files, run a pxz script, or test an SDK build.",
+      "category": "unity",
+      "skillFile": "upstream/skills/transform-cli/SKILL.md"
+    },
+    {
+      "name": "unity-cli",
+      "description": "Controls Unity Editors and projects from the command line, including a running Editor. Make sure to use this skill when the user asks to install or manage Editors, licenses, or projects, set up version control, build, test, edit scenes, run C#, look up the scripting API or manual for the project's Unity version, or run any unity command.",
+      "category": "unity",
+      "skillFile": "upstream/skills/unity-cli/SKILL.md"
+    },
+    {
+      "name": "unity-package-management",
+      "description": "Adds, removes, upgrades, and finds Unity (UPM) packages from outside the Editor. Use for package installs, checking package IDs and versions, or choosing which packages a game needs.",
+      "category": "unity",
+      "skillFile": "upstream/skills/unity-package-management/SKILL.md"
+    },
+    {
+      "name": "unity-pipeline",
+      "description": "Controls a Unity Editor or dev Player through the com.unity.pipeline package to compile, run tests, evaluate C#, method-reload code, enter Play Mode and capture screenshots. Make sure to use this skill when the user asks to drive, test, debug or inspect a running Unity Editor or Player from the command line.",
+      "category": "unity",
+      "skillFile": "upstream/skills/unity-pipeline/SKILL.md"
+    },
+    {
+      "name": "urp-postprocessing",
+      "description": "Sets up, configures, and debugs URP post-processing with the Volume framework. Use when asked to add or tune effects such as bloom, tonemapping, depth of field, or to fix Volume overrides that don't display.",
+      "category": "unity",
+      "skillFile": "upstream/skills/urp-postprocessing/SKILL.md"
+    },
+    {
+      "name": "validate-urp-render-graph-renderer-feature",
+      "description": "Reviews a Unity 6 URP ScriptableRendererFeature that uses the Render Graph API, checking resource wiring, material binding, execution structure, and best practices. Use when asked to review a URP Render Graph renderer feature.",
+      "category": "unity",
+      "skillFile": "upstream/skills/validate-urp-render-graph-renderer-feature/SKILL.md"
+    }
+  ]
+}

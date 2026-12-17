@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Awesome gamedev skills",
+    "description": "Adds 83 game-development skills from awesome-gamedev-agent-skills to each DSH agent: the router plus 82 engine, discipline, genre and workflow guides. Ask for a game or name the router explicitly, then matching skills load on demand. The catalog is a pinned Apache-2.0 snapshot with no runtime network access and no automatic updates. While enabled, its copies take precedence over same-name skills from the preset or ~/.agents/skills; disabling the plugin removes its copies and makes those skills visible again. Embedded files stay in the package."
+  }
+}

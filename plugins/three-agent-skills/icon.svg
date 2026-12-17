@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="three-agent-cube" x1="6" y1="5" x2="30" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1184A8" />
+      <stop offset="1" stop-color="#4A63E4" />
+    </linearGradient>
+  </defs>
+  <g stroke="url(#three-agent-cube)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 4.8 30.3 11.9v14.2L18 31.2 5.7 26.1V11.9L18 4.8Z" />
+    <path d="m5.7 11.9 12.3 6.9 12.3-6.9M18 18.8v12.4" />
+  </g>
+</svg>

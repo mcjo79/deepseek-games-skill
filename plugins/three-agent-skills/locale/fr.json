@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Compétences Three.js",
+    "description": "Ajoute les 2 compétences de bonnes pratiques Three.js et React Three Fiber d'emalorenzo/three-agent-skills à chaque agent DSH : three-best-practices et r3f-best-practices, avec leurs fichiers de règles. Demandez de l'aide pour écrire, relire ou optimiser du code Three.js, R3F ou Drei, ou pour travailler sur des shaders ou WebXR. L'instantané épinglé sous MIT ne fait aucun appel réseau à l'exécution et ne se met pas à jour automatiquement. Tant qu'il est actif, ses copies priment sur les compétences de même nom du preset ou de ~/.agents/skills ; le désactiver les retire et rend ces compétences à nouveau visibles.",
+    "detail": "docs/DETAIL.fr.md"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: three-agent-skills
+      name: '@local/dsh-three-agent-skills'

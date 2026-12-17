@@ -1,0 +1,35 @@
+{
+  "name": "@local/dsh-awesome-gamedev-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Integrate the awesome-gamedev-agent-skills catalog into DeepSeek Harness.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "manifest.json",
+    "upstream-pin.json",
+    "locale/*.json",
+    "icon.svg",
+    "upstream",
+    "scripts",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "scripts": {
+    "build:manifest": "node scripts/build-manifest.mjs",
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

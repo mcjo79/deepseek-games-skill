@@ -1,0 +1,3 @@
+- insert:
+    - id: unity-skills
+      name: '@local/dsh-unity-skills'

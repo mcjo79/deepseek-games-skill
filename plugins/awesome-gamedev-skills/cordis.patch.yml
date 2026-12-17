@@ -1,0 +1,3 @@
+- insert:
+    - id: awesome-gamedev-skills
+      name: '@local/dsh-awesome-gamedev-skills'

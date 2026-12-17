@@ -1,0 +1,15 @@
+{
+  "name": "deepseek-games-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Three DeepSeek Harness plugin bundles for game-development agent skills.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node scripts/test-all.mjs",
+    "build:manifests": "node scripts/build-all-manifests.mjs"
+  }
+}

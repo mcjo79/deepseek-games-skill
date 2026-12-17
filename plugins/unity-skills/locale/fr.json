@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Compétences Unity",
+    "description": "Ajoute 37 compétences de flux de travail Unity de Unity-Technologies/skills à chaque agent DSH : Unity CLI et pipelines, configuration de l'éditeur, UI, éclairage, audio, physique, XR, builds, achats intégrés (IAP), localisation et plus. Utilisez-les pour un projet Unity ou nommez une compétence comme unity-cli. Cet instantané épinglé est soumis à la Unity Companion License, destinée aux projets dépendants d'Unity, et ne se met pas à jour automatiquement. Certaines compétences demandent à l'agent d'utiliser la CLI Unity, de consulter la documentation Unity ou d'installer des paquets ; ces outils ne sont pas fournis. Tant qu'il est actif, ses copies priment sur les compétences de même nom du preset ou de ~/.agents/skills ; le désactiver les retire et rend ces compétences à nouveau visibles.",
+    "detail": "docs/DETAIL.fr.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unity skills",
+    "description": "Adds 37 Unity workflow skills from Unity-Technologies/skills to each DSH agent, covering Unity CLI and pipelines, editor setup, UI, lighting, audio, physics, XR, builds, in-app purchases (IAP), localization and more. Use them for Unity project work or name a skill such as unity-cli. This pinned snapshot is under the Unity Companion License for Unity-dependent projects and does not update automatically. Some skills direct the agent to use the Unity CLI, fetch Unity docs or install packages; those tools are not bundled. While enabled, its copies take precedence over same-name skills from the preset or ~/.agents/skills; disabling removes them and makes those skills visible again.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "emalorenzo/three-agent-skills",
+    "url": "https://github.com/emalorenzo/three-agent-skills",
+    "commit": "f950f95ae3b13581546e6d6d8b2f88a08eb3e577",
+    "capturedAt": "2026-12-17",
+    "license": "MIT",
+    "licenseFile": "upstream/LICENSE",
+    "noticeFile": "upstream/THIRD_PARTY_NOTICES.md"
+  },
+  "count": 2,
+  "skills": [
+    {
+      "name": "r3f-best-practices",
+      "description": "React Three Fiber (R3F) and Poimandres ecosystem best practices. Use when writing, reviewing, or optimizing R3F code. Triggers on tasks involving @react-three/fiber, @react-three/drei, zustand, @react-three/postprocessing, @react-three/rapier, or leva.",
+      "category": "threejs",
+      "skillFile": "upstream/skills/r3f-best-practices/SKILL.md"
+    },
+    {
+      "name": "three-best-practices",
+      "description": "Three.js performance optimization and best practices guidelines. Use when writing, reviewing, or optimizing Three.js code. Triggers on tasks involving 3D scenes, WebGL/WebGPU rendering, geometries, materials, textures, lighting, shaders, or TSL.",
+      "category": "threejs",
+      "skillFile": "upstream/skills/three-best-practices/SKILL.md"
+    }
+  ]
+}
